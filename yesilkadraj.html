@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doğa Fotoğrafları Blogu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+        header {
+            background: #4CAF50;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .column {
+            flex: 1;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+        .column img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .column h2 {
+            color: #333;
+        }
+        .column p {
+            color: #555;
+        }
+        form {
+            margin-top: 20px;
+            padding: 10px;
+            background: #fff;
+            border-radius: 5px;
+        }
+        form input, form textarea, form button {
+            display: block;
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        form button {
+            background: #4CAF50;
+            color: #fff;
+            border: none;
+        }
+        .login-form, .signup-form, .article-form {
+            width: 30%;
+        }
+        .hidden {
+            display: none;
+        }
+        .button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+        .form-container {
+            margin-top: 20px;
+            padding: 20px;
+            background: #fff;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Yeşil Kadraj - Tabiata Dair Bir Blog Sayfası</h1>
+    </header>
+
+    <div class="container">
+        <!-- Makaleler ve Resimler -->
+        <div class="row">
+            <div class="column">
+                <a href="photo-detail.html?src=https://gezipedia.com.tr/wp-content/uploads/2023/02/yildiz-park.jpg">
+                    <img src="https://gezipedia.com.tr/wp-content/uploads/2023/02/yildiz-park.jpg" alt="Yıldız Parkı Koru">
+                </a>
+                <h2>Yıldız Parkı Koru</h2>
+                <p>İstanbul'da doğanın huzurunu hissedebileceğiniz eşsiz bir yer.</p>
+            </div>
+            <div class="column">
+                <a href="photo-detail.html?src=https://media.california.com/media/_versions_webp/articles/lassen_peak__3888x2592____v1800x750__.webp">
+                    <img src="https://media.california.com/media/_versions_webp/articles/lassen_peak__3888x2592____v1800x750__.webp" alt="Mount Lassen">
+                </a>
+                <h2>Mount Lassen</h2>
+            </div>
+            <div class="column">
+                <a href="photo-detail.html?src=https://banfflakelouise.bynder.com/m/3d04f19979f432ec/2000x1080_jpg-2022_MoraineLake_TravelAlberta_RothandRamberg%20(3).jpg">
+                    <img src="https://banfflakelouise.bynder.com/m/3d04f19979f432ec/2000x1080_jpg-2022_MoraineLake_TravelAlberta_RothandRamberg%20(3).jpg" alt="Moraine Lake, Alberta">
+                </a>
+                <h2>Moraine Lake, Alberta</h2>
+                <p>Kanada'nın büyüleyici doğal manzaralarından biri olan Moraine Gölü, huzur dolu anlar sunar.</p>
+            </div>
+            <div class="column">
+                <a href="photo-detail.html?src=https://switzerland-tour.com/storage/media/4-ForArticles/swiss-mountains.jpg">
+                    <img src="https://switzerland-tour.com/storage/media/4-ForArticles/swiss-mountains.jpg" alt="Switzerland">
+                </a>
+                <h2>Switzerland</h2>
+                <p>Switzerland</p>
+            </div>    
+            <div class="column">
+                <div class="column">
+                    <img src="https://gezipedia.com.tr/wp-content/uploads/2023/02/yildiz-park.jpg" alt="Yıldız Parkı Koru">
+                    <h2>Yıldız Parkı Koru</h2>
+                    <p>İstanbul'da doğanın huzurunu hissedebileceğiniz eşsiz bir yer.</p>
+                </div>
+                <div class="column">
+                </div>
+                            </div>
+            <div class="column">
+                <div class="column">
+                
+    <img src="https://media.gettyimages.com/id/621019056/photo/waterfall-in-autumn-forest.jpg?s=1024x1024&w=gi&k=20&c=s8CCz_SXq2aVNatPbnTdBROkSazlYMIIzNZSoJXwFy8=">
+
+                </div>
+                </div>
+            <div class="column">
+            
+            </br>
+               
+        <img src="https://cdn.create.vista.com/api/media/small/255380328/stock-photo-beautiful-smoky-mountain-sunset" alt="Canada forest">
+                   
+                </div>
+                </div>
+        </div>
+    </div>
+        </div>
+
+        <!-- Kullanıcı Giriş ve Kayıt -->
+        <div class="row">
+            <div class="login-form column">
+                <h2>Giriş Yap</h2>
+                <form action="/login" method="post">
+                    <input type="email" name="email" placeholder="E-posta" required>
+                    <input type="password" name="password" placeholder="Şifre" required>
+                    <button type="submit">Giriş Yap</button>
+                </form>
+                <button onclick="toggleForms()">Kayıt Ol</button>
+            </div>
+            <div class="signup-form column hidden">
+                <h2>Kayıt Ol</h2>
+                <form id="signupForm">
+                    <input type="text" name="username" placeholder="Kullanıcı Adı" required>
+                    <input type="email" id="email" name="email" placeholder="E-posta" required>
+                    <input type="password" id="password" name="password" placeholder="Şifre (en az 8 karakter)" required>
+                    <button type="button" onclick="submitSignup()">Kayıt Ol</button>
+                </form>
+                <button onclick="toggleForms()">Giriş Yap</button>
+            </div>
+        </div>
+
+        <!-- Gönderi Oluşturma -->
+        <div class="row">
+            <div class="column">
+                <h2>Gönderi Oluştur</h2>
+                <form action="/submit-article" method="post" enctype="multipart/form-data">
+                    <input type="text" name="title" placeholder="Gönderi Başlığı" required>
+                    <textarea name="content" rows="10" placeholder="Gönderi İçeriği" required></textarea>
+                    <input type="file" name="photo" accept="image/*" required>
+                    <button type="submit">Gönderi Yayınla</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Başarılı Kayıt Mesajı -->
+        <div id="successMessage" class="form-container" style="display: none;">
+            <h2>Sitemize Kayıt Olduğunuz İçin Teşekkür Ederiz!</h2>
+            <button class="button" onclick="goToHomePage()">Ana Sayfaya Dön</button>
+        </div>
+    </div>
+
+    <script>
+        function toggleForms() {
+            document.querySelector('.login-form').classList.toggle('hidden');
+            document.querySelector('.signup-form').classList.toggle('hidden');
+        }
+
+        function submitSignup() {
+            var email = document.getElementById('email').value;
+            var password = document.getElementById('password').value;
+
+            if (password.length >= 8 && validateEmail(email)) {
+                document.querySelector('.signup-form').style.display = 'none';
+                document.getElementById('successMessage').style.display = 'block';
+            } else {
+                alert('Lütfen geçerli bir e-posta adresi ve en az 8 karakterli bir şifre girin.');
+            }
+        }
+
+        function validateEmail(email) {
+            var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(email);
+        }
+
+        function goToHomePage() {
+            window.location.href = '/'; // Ana sayfaya yönlendirir
+        }
+    </script>
+</body>
+</html>
